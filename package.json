@@ -1,0 +1,18 @@
+{
+  "name": "backend-simples",
+  "version": "1.0.0",
+  "description": "Projeto backend simples com Node.js e Express",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {},
+  "keywords": ["express", "nodejs"],
+  "author": "",
+  "license": "ISC"
+}

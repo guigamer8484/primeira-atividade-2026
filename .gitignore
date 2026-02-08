@@ -1,0 +1,32 @@
+# Dependências
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Compilação/Build
+dist/
+build/
+
+# Misc
+.cache
+*.tmp
